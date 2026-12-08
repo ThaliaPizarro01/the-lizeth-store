@@ -45,9 +45,27 @@ export const products: Product[] = [
   //   description: "Argollas, aretes con circonita y aretes de bolita en un solo set. Tres estilos para combinar según el día.",
   //   image: j("Set-Aretes-Brillo3.jpg"), images: [j("Set-Aretes-Brillo3.jpg"), j("Set-Aretes-Brillo3a.jpg")] },
 
-  { id: "love-spell", name: "Love Spell", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
+  { id: "love-spell", name: "Mist Corporal Love Spell Shimmer", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
     description: "Frutal. Floral. Romántico. Dulce. Femenino. Clásico, con shimmer.",
     image: f("love-spell-shimmer.png"), images: [f("love-spell-shimmer.png"), f("love-spell-shimmer.png")] },
+  { id: "fragancia-bare-vanilla", name: "Mist Corporal Bare Vanilla Shimmer", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
+    description: "Una mezcla deliciosamente ligera de dulzura etérea y calidez lujosa. La vainilla batida y esponjosa se une al suave cashmere para una intimidad relajada. Cálida y reconfortante. Una explosión de comodidad dulce e indulgente. 250 ml.",
+    image: f("fragancia-bare-vanilla.jpg"), images: [f("fragancia-bare-vanilla.jpg"), f("fragancia-bare-vanilla.jpg")] },
+  { id: "fragancia-coconut-passion", name: "Mist Corporal Coconut Passion Shimmer", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
+    description: "Cremoso. Tropical. Dulce. Cálido. Coco. Vainilla. 250 ml.",
+    image: f("fragancia-coconut-passion.jpg"), images: [f("fragancia-coconut-passion.jpg"), f("fragancia-coconut-passion.jpg")] },
+  { id: "fragancia-pure-seduction", name: "Mist Corporal Pure Seduction Shimmer", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
+    description: "Una fusión cautivadora de fruta dulce y ligeramente ácida con flores limpias. La ciruela jugosa y la fresia triturada cautivan los sentidos con un resplandor seductor. Audaz y divertida. Una infusión frutal y seductora. 250 ml.",
+    image: f("fragancia-pure-seduction.jpg"), images: [f("fragancia-pure-seduction.jpg"), f("fragancia-pure-seduction.jpg")] },
+  { id: "crema-bare-vanilla", name: "Loción Corporal Bare Vanilla Shimmer", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
+    description: "Dulce. Cálido. Cremoso. Reconfortante. Vainilla. Ámbar. 236 ml.",
+    image: f("crema-bare-vanilla.jpg"), images: [f("crema-bare-vanilla.jpg"), f("crema-bare-vanilla.jpg")] },
+  { id: "crema-coconut-passion", name: "Loción Corporal Coconut Passion Shimmer", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
+    description: "Bronceada y sensual. Un aire embriagador y decadente. Tipo de fragancia: Gourmand de Coco. Notas de mora, leche de coco, lirio silvestre, flor de frambuesa, ámbar azucarado y sándalo cálido. 236 ml.",
+    image: f("crema-coconut-passion.jpg"), images: [f("crema-coconut-passion.jpg"), f("crema-coconut-passion.jpg")] },
+  { id: "crema-pure-seduction", name: "Loción Corporal Pure Seduction Shimmer", type: "fragancia", categories: ["shimmer"], label: "Victoria's Secret", price: 65,
+    description: "Frutal. Dulce. Sensual. Vibrante. Juvenil. Atrevido. 236 ml.",
+    image: f("crema-pure-seduction.jpg"), images: [f("crema-pure-seduction.jpg"), f("crema-pure-seduction.jpg")] },
 
 ];
 

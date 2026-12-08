@@ -9,6 +9,7 @@ export type Combo = {
 };
 
 const c = (n: string) => `/imagenes/combos/${n}`;
+const f = (n: string) => `/imagenes/fragancias/${n}`;
 
 export const combos: Combo[] = [
 
@@ -37,6 +38,30 @@ export const combos: Combo[] = [
     image: c("Set-Solstice.jpg"),
     images: [c("Set-Solstice.jpg"), "/imagenes/joyas/Collar-Rispery4.jpg", "/imagenes/joyas/anillo2.png"],
     includes: ["Collar Rispery", "Anillo Party"]
+  },
+
+  {
+    id: "combo-bare-vanilla", name: "Combo Bare Vanilla", price: 120,
+    description: "Lleva la fragancia (250 ml) y la crema (236 ml) Bare Vanilla Shimmer de Victoria's Secret, con un aroma dulce, cálido y cremoso a vainilla. Úsalas juntas para que el aroma dure más en tu piel.",
+    image: f("combo-bare-vanilla.jpg"),
+    images: [f("combo-bare-vanilla.jpg"), f("fragancia-bare-vanilla.jpg"), f("crema-bare-vanilla.jpg")],
+    includes: ["Fragancia Bare Vanilla Shimmer", "Crema Bare Vanilla Shimmer"]
+  },
+
+  {
+    id: "combo-coconut-passion", name: "Combo Coconut Passion", price: 120,
+    description: "Lleva la fragancia (250 ml) y la crema (236 ml) Coconut Passion Shimmer de Victoria's Secret, con un aroma tropical, dulce y cremoso a coco y vainilla. Úsalas juntas para que el aroma dure más en tu piel.",
+    image: f("combo-coconut-passion.jpg"),
+    images: [f("combo-coconut-passion.jpg"), f("fragancia-coconut-passion.jpg"), f("crema-coconut-passion.jpg")],
+    includes: ["Fragancia Coconut Passion Shimmer", "Crema Coconut Passion Shimmer"]
+  },
+
+  {
+    id: "combo-pure-seduction", name: "Combo Pure Seduction", price: 120,
+    description: "Lleva la fragancia (250 ml) y la crema (236 ml) Pure Seduction Shimmer de Victoria's Secret, con un aroma frutal, dulce y sensual. Úsalas juntas para que el aroma dure más en tu piel.",
+    image: f("combo-pure-seduction.jpg"),
+    images: [f("combo-pure-seduction.jpg"), f("fragancia-pure-seduction.jpg"), f("crema-pure-seduction.jpg")],
+    includes: ["Fragancia Pure Seduction Shimmer", "Crema Pure Seduction Shimmer"]
   },
 
 ];

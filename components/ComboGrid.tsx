@@ -11,7 +11,7 @@ export default function ComboGrid() {
         <span>COMBINACIONES QUE ENCANTAN</span>
       </div>
       <div className="category-description">
-        Lleva tu fragancia favorita junto a algunas piezas hermosas a un precio especial
+        Lleva tus joyas, mist y lociones favoritas juntas a un precio especial
       </div>
       <div className="products-grid">
         {combos.map((c) => (
