@@ -5,7 +5,7 @@ import { useState } from "react";
 const links = [
   ["/#inicio", "Inicio"],
   ["/#joyas", "Joyas"],
-  ["/#fragancias", "Victoria Secret"],
+  ["/#fragancias", "Victoria's Secret"],
   ["/#combos", "Combos"],
   ["/#pagos", "Formas de pago"],
   ["/#nosotros", "Nosotros"],
